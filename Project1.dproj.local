@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2026/01/31 11:58:16.067,=C:\Users\Gabe\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/01/31 16:09:22.711,C:\Users\Gabe\Documents\Embarcadero\Studio\Projects\projeto api\API.pas=C:\Users\Gabe\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/01/31 16:09:22.711,C:\Users\Gabe\Documents\Embarcadero\Studio\Projects\projeto api\API.dfm=C:\Users\Gabe\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/01/31 16:09:28.223,C:\Users\Gabe\Documents\Embarcadero\Studio\Projects\projeto api\Project1.dproj=C:\Users\Gabe\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2026/01/31 16:10:28.848,D:\Tech4Me\projeto api\Project1.dproj=C:\Users\Gabe\Documents\Embarcadero\Studio\Projects\projeto api\Project1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
